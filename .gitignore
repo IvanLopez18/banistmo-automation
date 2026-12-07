@@ -1,0 +1,24 @@
+
+# Gradle
+.gradle/
+build/
+
+# Serenity reports and downloaded documents
+target/
+
+# IntelliJ IDEA
+.idea/
+*.iml
+out/
+
+# Eclipse
+.classpath
+.project
+.settings/
+
+# Operating system
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
